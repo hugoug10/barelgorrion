@@ -1697,3 +1697,10 @@ p {
         transform: none;
     }
 }
+
+/* Degustación de tortillas terminada: fuera la pestaña del menú y el punto del menú móvil.
+   El aviso de la portada (.tortilla-band) se queda, ahora con la tortilla ganadora. */
+.nav-links li:has(.nav-tortilla-badge),
+.hamburger::after {
+    display: none;
+}

@@ -26,6 +26,17 @@ de la mesa y vota su favorita. La ganadora entra en la carta.
 5. **Votos a cero**: admin → "Borrar todos los votos". Hacerlo antes del evento si alguien ha
    probado a votar.
 
+## Estado actual (diciembre 2026): terminada, con ganadora
+
+La cata del 30 de octubre de 2026 terminó. Ganó la **tortilla de queso de cabra y cebolla
+caramelizada al Oporto**.
+
+- La pestaña "TORTILLAS" y el punto del menú móvil están ocultos (bloque al final de `styles.css`).
+- El aviso de la portada (`.tortilla-band` en `index.html`) anuncia la ganadora y enlaza a la
+  página del evento, que también la anuncia. **Se deja puesto hasta que el dueño diga lo
+  contrario** (por ejemplo, cuando haya un cartel nuevo que poner en su lugar). Para quitarlo,
+  borrar la sección o añadir `.tortilla-band` al bloque oculto de `styles.css`.
+
 ## Mostrar u ocultar el evento
 
 La pestaña "TORTILLAS" del menú, el punto del menú móvil y el aviso de la portada se ocultan
