@@ -490,6 +490,17 @@ p {
     font-weight: 700;
 }
 
+/* Aviso de la ganadora: sin enlace, solo pastilla + texto */
+.tortilla-banner--ganadora {
+    grid-template-columns: auto 1fr;
+}
+
+.tortilla-banner .tortilla-gracias {
+    margin-top: 0.6rem;
+    color: var(--text-main);
+    font-style: italic;
+}
+
 .tortilla-banner .tortilla-cta {
     display: inline-flex;
     align-items: center;
